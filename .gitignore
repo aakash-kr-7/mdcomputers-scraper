@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+mdcomputers_products.csv
+mdcomputers_products.json
